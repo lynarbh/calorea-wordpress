@@ -1,0 +1,5 @@
+.DS_Store
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/wpcf7_uploads/
+*.log
